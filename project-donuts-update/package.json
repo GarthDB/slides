@@ -1,0 +1,14 @@
+{
+  "name": "project-donuts-update",
+  "private": true,
+  "scripts": {
+    "dev": "slidev slides.md --open",
+    "build": "slidev build slides.md --out dist",
+    "preview": "pnpm dlx serve dist -l 3031"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.0"
+  }
+}
